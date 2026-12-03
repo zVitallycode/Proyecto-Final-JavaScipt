@@ -11,6 +11,8 @@ const producto = document.getElementById("producto");
 const cantidad = document.getElementById("cantidad");
 const mensaje = document.getElementById("mensaje");
 const lista = document.getElementById("lista");
+const mostrarPrecioUnitario = document.getElementById("precio");
+const mostrarSubtotalProducto = document.getElementById("subtotalProducto");
 
 function mostrarPrecio() {
     let precio = 0;
@@ -23,9 +25,8 @@ function mostrarPrecio() {
             subtotal = precio * unidades;
         }
     }
-
-    document.getElementById("precio").textContent = precio.toLocaleString("es-CO");
-    document.getElementById("subtotalProducto").textContent = subtotal.toLocaleString("es-CO");
+mostrarPrecioUnitario.textContent = precio.toLocaleString("es-CO");
+mostrarSubtotalProducto.textContent = subtotal.toLocaleString("es-CO");
 }
 
 function agregarProducto() {
