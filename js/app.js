@@ -28,7 +28,6 @@ function mostrarPrecio() {
     document.getElementById("subtotalProducto").textContent = subtotal.toLocaleString("es-CO");
 }
 
-// Validar los datos y guardar un nuevo registro
 function agregarProducto() {
     let unidades = Number(cantidad.value);
 
