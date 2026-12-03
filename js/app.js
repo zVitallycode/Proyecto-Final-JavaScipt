@@ -18,8 +18,8 @@ const mostrarSubtotal = document.getElementById("subtotal");
 const mostrarPorcentaje = document.getElementById("porcentaje");
 const mostrarDescuento = document.getElementById("descuento");
 const mostrarTotal = document.getElementById("total");
-const mostrarDescuento = document.getElementById("descuento");
-const mostrarTotal = document.getElementById("total");
+const agregar = document.getElementById("agregar");
+const reiniciar = document.getElementById("reiniciar");
 
 function mostrarPrecio() {
     let precio = 0;
@@ -32,8 +32,8 @@ function mostrarPrecio() {
             subtotal = precio * unidades;
         }
     }
-mostrarPrecioUnitario.textContent = precio.toLocaleString("es-CO");
-mostrarSubtotalProducto.textContent = subtotal.toLocaleString("es-CO");
+    mostrarPrecioUnitario.textContent = precio.toLocaleString("es-CO");
+    mostrarSubtotalProducto.textContent = subtotal.toLocaleString("es-CO");
 }
 
 function agregarProducto() {
