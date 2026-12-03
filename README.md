@@ -9,9 +9,9 @@ Fue desarrollado como proyecto final del curso de Programación con JavaScript d
 
 ## Integrantes
 
-Samuel Tuberquia David
-Daniel Felipe Montero
-Duban Lobo Zabala
+ Samuel Tuberquia David
+ Daniel Felipe Montero
+ Duban Lobo Zabala
 
 ## Tecnologías utilizadas
 
