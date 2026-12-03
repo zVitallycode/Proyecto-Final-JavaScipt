@@ -18,6 +18,8 @@ const mostrarSubtotal = document.getElementById("subtotal");
 const mostrarPorcentaje = document.getElementById("porcentaje");
 const mostrarDescuento = document.getElementById("descuento");
 const mostrarTotal = document.getElementById("total");
+const mostrarDescuento = document.getElementById("descuento");
+const mostrarTotal = document.getElementById("total");
 
 function mostrarPrecio() {
     let precio = 0;
@@ -111,5 +113,5 @@ function nuevoPedido() {
 
 producto.addEventListener("change", mostrarPrecio);
 cantidad.addEventListener("input", mostrarPrecio);
-document.getElementById("agregar").addEventListener("click", agregarProducto);
-document.getElementById("reiniciar").addEventListener("click", nuevoPedido);
+agregar.addEventListener("click", agregarProducto);
+reiniciar.addEventListener("click", nuevoPedido);
