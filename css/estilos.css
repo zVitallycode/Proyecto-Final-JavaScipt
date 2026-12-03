@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #FAF8F5;
+    color: #26221F;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    background-color: #B71C1C;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 28px;
+}
+
+
+section {
+    background-color: white;
+    border: 1px solid #E3DBD0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+h2 {
+    color: #B71C1C;
+    font-size: 22px;
+    margin-top: 0;
+    border-bottom: 2px solid #F4EFE8;
+    padding-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+select, input {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #E3DBD0;
+    border-radius: 5px;
+    font: inherit;
+    box-sizing: border-box;
+    background-color: #FAF8F5;
+    color: #26221F;
+}
+
+
+button {
+    background-color: #B71C1C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8E1414;
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid #B71C1C;
+    outline-offset: 2px;
+}
+
+#reiniciar {
+    background-color: #F4EFE8;
+    color: #B71C1C;
+    border: 1px solid #B71C1C;
+}
+
+#reiniciar:hover {
+    background-color: #B71C1C;
+    color: white;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #E3DBD0;
+}
+
+th {
+    background-color: #F4EFE8;
+    color: #26221F;
+}
+
+
+#precio, #subtotalProducto, #total {
+    color: #B71C1C;
+    font-weight: bold;
+}
+
+section p strong {
+    display: block;
+    background-color: #F4EFE8;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 22px;
+    color: #B71C1C;
+}
+
+#mensaje {
+    font-weight: bold;
+    color: #5E564F;
+}

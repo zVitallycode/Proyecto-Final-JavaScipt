@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de pedidos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <h1>Sistema de pedidos</h1>
+
+    <section>
+        <h2>Registrar producto</h2>
+        <label for="producto">Producto:</label>
+        <select id="producto">
+            <option value="">Seleccionar producto</option>
+            <option value="0">Hamburguesa</option>
+            <option value="1">Perro caliente</option>
+            <option value="2">Sándwich</option>
+            <option value="3">Papas fritas</option>
+            <option value="4">Bebida</option>
+        </select>
+        <p>Precio unitario: $<span id="precio">0</span></p>
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" id="cantidad" min="1" step="1">
+        <p>Subtotal: $<span id="subtotalProducto">0</span></p>
+        <button type="button" id="agregar">Agregar al pedido</button>
+        <p id="mensaje" aria-live="polite"></p>
+    </section>
+
+    <section>
+        <h2>Detalle del pedido</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio unitario</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="lista"></tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Resumen del pedido</h2>
+        <p>Total de unidades: <span id="unidades">0</span></p>
+        <p>Subtotal: $<span id="subtotal">0</span></p>
+        <p>Descuento (<span id="porcentaje">0</span>%): $<span id="descuento">0</span></p>
+        <p><strong>Total a pagar: $<span id="total">0</span></strong></p>
+        <button type="button" id="reiniciar">Nuevo pedido</button>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
