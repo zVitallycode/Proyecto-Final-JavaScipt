@@ -13,6 +13,11 @@ const mensaje = document.getElementById("mensaje");
 const lista = document.getElementById("lista");
 const mostrarPrecioUnitario = document.getElementById("precio");
 const mostrarSubtotalProducto = document.getElementById("subtotalProducto");
+const mostrarUnidades = document.getElementById("unidades");
+const mostrarSubtotal = document.getElementById("subtotal");
+const mostrarPorcentaje = document.getElementById("porcentaje");
+const mostrarDescuento = document.getElementById("descuento");
+const mostrarTotal = document.getElementById("total");
 
 function mostrarPrecio() {
     let precio = 0;
@@ -88,11 +93,11 @@ function mostrarPedido() {
     let total = subtotal - descuento;
 
     lista.innerHTML = filas;
-    document.getElementById("unidades").textContent = unidades;
-    document.getElementById("subtotal").textContent = subtotal.toLocaleString("es-CO");
-    document.getElementById("porcentaje").textContent = porcentaje;
-    document.getElementById("descuento").textContent = descuento.toLocaleString("es-CO");
-    document.getElementById("total").textContent = total.toLocaleString("es-CO");
+    mostrarUnidades.textContent = unidades;
+    mostrarSubtotal.textContent = subtotal.toLocaleString("es-CO");
+    mostrarPorcentaje.textContent = porcentaje;
+    mostrarDescuento.textContent = descuento.toLocaleString("es-CO");
+    mostrarTotal.textContent = total.toLocaleString("es-CO");
 }
 
 function nuevoPedido() {
